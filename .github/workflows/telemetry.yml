@@ -1,0 +1,37 @@
+name: Update Mist Telemetry Cards
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Mist-Hashira telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: HashiraTokito
+        run: python3 scripts/generate_telemetry.py
+
+      - name: Commit updated telemetry SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg assets/langs-card.svg assets/activity-graph.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): refresh Mist-Hashira dashboard SVGs"
+            git push
+          fi
