@@ -84,7 +84,7 @@
 
 **Systems & Security:** Linux Essentials · Linux I · Linux II · Operating Systems Basics · Network Defense · Endpoint Security · Cyber Threat Management · Introduction To Cybersecurity
 
-**Problem Solving:** 500 Problems On CodeChef · LeetCode 50 Days Challenge
+**Problem Solving:** 500 Problems On CodeChef · LeetCode 50 Days Challenge✅
 
 </details>
 
