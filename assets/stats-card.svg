@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" role="img" aria-label="Hashira Telemetry: 23 public repositories, 21 original projects, 14 stars, 222 contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" role="img" aria-label="Hashira Telemetry: 24 public repositories, 22 original projects, 14 stars, 228 contributions">
 <defs>
   <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#112336"/><stop offset="1" stop-color="#0d1b2a"/></linearGradient>
   <linearGradient id="shim" x1="0" x2="1"><stop offset="0" stop-color="#a8dadc" stop-opacity="0"/><stop offset=".5" stop-color="#e6f0f5"/><stop offset="1" stop-color="#a8dadc" stop-opacity="0"/></linearGradient>
@@ -26,11 +26,11 @@
   <g font-size="12.5">
     <circle cx="30" cy="69" r="3" fill="#a8dadc"/>
     <text class="sans" x="42" y="73" fill="#8aa5bd">Public Repositories</text>
-    <text class="mono" x="238" y="73" font-weight="700" text-anchor="end" fill="#e6f0f5">23</text>
+    <text class="mono" x="238" y="73" font-weight="700" text-anchor="end" fill="#e6f0f5">24</text>
 
     <circle cx="30" cy="96" r="3" fill="#6c8ead"/>
     <text class="sans" x="42" y="100" fill="#8aa5bd">Original Projects</text>
-    <text class="mono" x="238" y="100" font-weight="700" text-anchor="end" fill="#e6f0f5">21</text>
+    <text class="mono" x="238" y="100" font-weight="700" text-anchor="end" fill="#e6f0f5">22</text>
 
     <circle cx="30" cy="123" r="3" fill="#a8dadc"/>
     <text class="sans" x="42" y="127" fill="#8aa5bd">Stars Earned</text>
@@ -38,7 +38,7 @@
 
     <circle cx="30" cy="150" r="3" fill="#6c8ead"/>
     <text class="sans" x="42" y="154" fill="#8aa5bd">Contributions</text>
-    <text class="mono" x="238" y="154" font-weight="700" text-anchor="end" fill="#e6f0f5">222</text>
+    <text class="mono" x="238" y="154" font-weight="700" text-anchor="end" fill="#e6f0f5">228</text>
 
     <circle cx="30" cy="176" r="3" fill="#4e7a9e"/>
     <text class="sans" x="42" y="180" fill="#8aa5bd">Active Since</text>
@@ -51,7 +51,7 @@
     <circle r="40" fill="none" stroke="#22384d" stroke-width="1" stroke-dasharray="3 5"/>
     <circle r="34" fill="#0d1b2a" stroke="#1d344a" stroke-width="5"/>
     <circle r="34" fill="none" stroke="#a8dadc" stroke-width="5" stroke-linecap="round"
-            stroke-dasharray="213.6" stroke-dashoffset="66.8" transform="rotate(-90)" class="gp"/>
+            stroke-dasharray="213.6" stroke-dashoffset="61.8" transform="rotate(-90)" class="gp"/>
     <text class="sans" x="0" y="9" font-size="25" font-weight="700" text-anchor="middle" fill="#e6f0f5">A+</text>
     <text class="mono" x="0" y="57" font-size="9" letter-spacing="2.2" text-anchor="middle" fill="#6c8ead">MIST TIER</text>
   </g>
